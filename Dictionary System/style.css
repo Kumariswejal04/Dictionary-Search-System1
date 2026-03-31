@@ -1,0 +1,118 @@
+/* ── General Page Styles ── */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  padding: 20px;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2b6cb0;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #2d3748;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+/* ── Each Section Box ── */
+.box {
+  background: #fff;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ── Input Fields ── */
+input[type="text"],
+input[type="number"] {
+  padding: 8px 12px;
+  border: 1px solid #a0aec0;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  margin-right: 8px;
+  margin-bottom: 10px;
+  width: 48%;
+}
+
+/* ── Buttons ── */
+button {
+  padding: 9px 20px;
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2c5282;
+}
+
+/* ── Result Text ── */
+.result {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.result.found {
+  background-color: #c6f6d5;
+  color: #276749;
+}
+
+.result.not-found {
+  background-color: #fed7d7;
+  color: #9b2c2c;
+}
+
+.result.info {
+  background-color: #bee3f8;
+  color: #2a4365;
+}
+
+.result.warning {
+  background-color: #fefcbf;
+  color: #744210;
+}
+
+/* ── Dictionary Table ── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #2b6cb0;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover td {
+  background-color: #ebf8ff;
+}
+
+/* Frequency badge */
+.badge {
+  background: #2b6cb0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+}

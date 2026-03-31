@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dictionary Search System</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <h1>Dictionary Search and Auto Suggestion</h1>
+
+    
+    <!-- Search Word -->
+     <div class="box">
+        <h2>1.Search a word</h2>
+        <input type="text" id="searchInput" placeholder="Enter a word to search..."/>
+        <button onclick="searchWord()">Search</button>
+        <p id="searchResult" class="result"></p>
+     </div>
+     
+     <!-- Add word -->
+      <div class="box">
+        <h2>2.Add a new word</h2>
+        <input type="text" id="addInput" placeholder="Enter a new word to add..."/>
+        <button onclick="addWord()">Add Word</button>
+        <p id="addResult" class="result"></p>
+      </div>
+        
+      <!-- Prefix Suggestion -->
+      <div class="box">
+        <h2>3.Prefix Suggestion</h2>
+        <input type="text" id="prefixInput" placeholder="Enter a prefix to get suggestions..."/>
+        <input type="number" id="kInput" value="3" placeholder="Max Results (k)" />
+        <button onclick="suggestwords()">Suggest</button>
+        <p id="suggestResult" class="result"></p>
+      </div>
+        
+      <!-- Dictionary Table -->
+        <div class="box">
+        <h2>4.All Words in Dictionary</h2>
+        <table id="dictTable">
+            <thead>
+            <tr>
+              <th>S.No</th>
+              <th>Word</th>
+              <th>Frequency(Searched)</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+</html>
